@@ -79,7 +79,7 @@ jobs:
         with:
           name: ${{ env.APP_NAME }}-windows-packages
           path: |
-            bin/${{ env.APP_NAME }}-installer.exe
+            bin/${{ env.APP_NAME }}-amd64-installer.exe
           retention-days: 7
 
   create-release:
