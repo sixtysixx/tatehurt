@@ -50,6 +50,9 @@ jobs:
       - name: Install wails3 CLI
         run: go install github.com/wailsapp/wails/v3/cmd/wails3@latest
         shell: bash
+      - name: Install NSIS
+        run: choco install nsis -y
+        shell: bash
       - name: Build Windows
         run: task build
         shell: bash
