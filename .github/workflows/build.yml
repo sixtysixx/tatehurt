@@ -73,7 +73,7 @@ jobs:
       - name: Verify binary
         run: |
           ls -la bin/
-          ./bin/${{ env.APP_NAME }}.exe --version || true
+          file bin/${{ env.APP_NAME }}.exe
         shell: bash
 
       - name: Upload Windows binary
