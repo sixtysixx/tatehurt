@@ -50,12 +50,17 @@ jobs:
       - name: Install wails3 CLI
         run: go install github.com/wailsapp/wails/v3/cmd/wails3@latest
         shell: bash
+      - name: Build Windows
+        run: task build
+        shell: bash
+        env:
+          CGO_ENABLED: 0
 
-      - name: Download Windows binary
-        uses: actions/download-artifact@v4
-        with:
-          name: ${{ env.APP_NAME }}-windows-amd64
-          path: bin/
+      - name: Verify binary
+        run: |
+          ls -la bin/
+          file bin/${{ env.APP_NAME }}.exe
+        shell: bash
 
       - name: Create NSIS installer
         run: task windows:create:nsis:installer
@@ -68,7 +73,6 @@ jobs:
         shell: bash
         env:
           CGO_ENABLED: 0
-
       - name: Upload Windows packages
         uses: actions/upload-artifact@v4
         with:
