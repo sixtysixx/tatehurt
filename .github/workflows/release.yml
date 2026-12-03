@@ -74,18 +74,12 @@ jobs:
         env:
           CGO_ENABLED: 0
 
-      - name: Create MSIX package
-        run: task windows:create:msix:package
-        shell: bash
-        env:
-          CGO_ENABLED: 0
       - name: Upload Windows packages
         uses: actions/upload-artifact@v4
         with:
           name: ${{ env.APP_NAME }}-windows-packages
           path: |
             bin/${{ env.APP_NAME }}-installer.exe
-            bin/${{ env.APP_NAME }}-amd64.msix
           retention-days: 7
 
   create-release:
