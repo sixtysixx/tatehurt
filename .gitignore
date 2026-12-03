@@ -1,6 +1,7 @@
 # bullshit
 .arive
 .task
+.omp
 
 # Build outputs
 bin/
