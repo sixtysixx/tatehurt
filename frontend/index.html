@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+    <link rel="stylesheet" href="/style.css"/>
+    <title>tatehurt</title>
+</head>
+<body>
+    <div class="bg-gif" aria-hidden="true"></div>
+    <main class="app" id="app">
+        <section class="debug-log" id="debugLog" aria-label="Debug Log" role="log" aria-live="polite"></section>
+
+        <section class="editor-wrapper" aria-label="Script Editor">
+            <textarea
+                class="script-editor"
+                id="scriptInput"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                placeholder='print("Hi")'
+                aria-label="Script or command input"
+            ></textarea>
+        </section>
+
+        <footer class="action-bar">
+            <button type="button" class="action-btn" id="injectBtn" title="Inject Sirhurt (!INJECT)">Inject</button>
+            <button type="button" class="action-btn" id="executeBtn" title="Execute script (Ctrl+Enter)">Execute</button>
+        </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

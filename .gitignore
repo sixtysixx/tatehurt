@@ -1,0 +1,19 @@
+# bullshit
+.arive
+.task
+
+# Build outputs
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+*.log
